@@ -1,11 +1,3 @@
----
-layout: post
-title: "React Unit test with Jest, Typescript, Redux"
-author: "Tylor Shin"
-categories: workflow
-tags: [jest, redux, react, test, unit test]
-image: packageJson.png
----
 # Background
 We've been used Jest with [Enzyme](https://github.com/airbnb/enzyme).  
 However, because of the decorators(or HoC) we barely unit tests for the React components.  
